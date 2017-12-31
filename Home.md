@@ -1,1 +1,1 @@
-Welcome to the lui wiki!
+Welcome to the monescript wiki!
