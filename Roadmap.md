@@ -1,18 +1,16 @@
 # Convenience:
-- remainder of the transactions! - variable that represents the sum of all postings above
+- Add variable representing remainder of the transactions - variable that represents the sum of all postings above
   - https://www.ledger-cli.org/3.0/doc/ledger3.html#Calculated-totals
-
-- sort accounts by amount
-- show comments in the table
+- Sort accounts by amount
+- Show comments in the table
 - Add a reload button
-- improve performance (especially weekly graph)
-
-- Warning if transaction date is out of order (e.g. 2018 vs 2019)
+- Improve performance (especially weekly graph)
+- Show warning if transaction date is out of order (e.g. 2018 vs 2019)
 
 
 # Tags:
-- show list of all tags
-- show tag next to transaction part
+- Show list of all tags
+- Show tag next to transaction part
   - or rather filter tagged parts of the transaction
 
 # Graphs
