@@ -1,15 +1,24 @@
+# Convenience:
+- remainder of the transactions! - variable that represents the sum of all postings above
+  - https://www.ledger-cli.org/3.0/doc/ledger3.html#Calculated-totals
 
-## Milestones
+- sort accounts by amount
+- show comments in the table
+- Add a reload button
+- improve performance (especially weekly graph)
 
-### Milestone 3 - show balance in the browser
+- Warning if transaction date is out of order (e.g. 2018 vs 2019)
 
-- account balance table
 
-### Milestone 2 - build single pass model with error reporting
+# Tags:
+- show list of all tags
+- show tag next to transaction part
+  - or rather filter tagged parts of the transaction
 
-- show the failed line and highlight the error part
-- build the full calculated model
+# Graphs
+- Spendings pie chart visualization
 
-### Milestone 1 - parsing simple ledger file
-
-- Basic syntax parsing support
+# Reminders
+- TODO general
+- Dated reminders
+- Bill reminders
